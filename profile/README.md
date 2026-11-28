@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/72fca5de-45e5-425c-8354-443bbc0f24f9
 
 ---
 
-### Flagship Project — [Project Aethel](https://github.com/tonlab-org/Aethel)
+### Flagship Project — [Aethel](https://github.com/tonlab-org/Aethel)
 
 Local-first multi-modal AI workspace for **LibreOffice Writer &amp; Calc** — featuring Vision-to-Layout cloning, autonomous UNO document &amp; spreadsheet actions, dual **Ollama + `llama.cpp`** support, and **zero `pip` dependencies**.
 
