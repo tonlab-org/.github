@@ -4,11 +4,7 @@
   <strong>Local-First, Privacy-Focused Open-Source AI Tools &amp; Autonomous Workspaces</strong>
 </p>
 
-
-
-https://github.com/user-attachments/assets/c8be3b2b-02a8-4640-850b-416fcacf02ec
-
-
+https://github.com/user-attachments/assets/72fca5de-45e5-425c-8354-443bbc0f24f9
 
 <p align="center">
   <a href="https://tonlab.org">Website</a> &middot;
